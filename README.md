@@ -1,4 +1,4 @@
 # git-traning
 GitHub traning
 <br>
-author by hamza
+author by hamza afzal
